@@ -1,5 +1,5 @@
 
-# [Jordin Chavez](https://iordjn.github.io/Jordin-Portfolio/)
+
 
 Computer Programming AAS at SCTCC<br>
 
@@ -15,7 +15,7 @@ Computer Programming AAS at SCTCC<br>
     ▓▓██                          ┌────────────────────────────────────────────────────────────────┐  ██▓▓
     ▓▓██        ░▒▓▓▓▓▒░          │ iordjn / README.md                                             │  ██▓▓
     ▓▓██      ░▓██▒▒██▒▓▓░        │                                                                │  ██▓▓
-    ▓▓██     ▒▓██▒░░▒███▓▓▒       │ Jordin Chavez                                                  │  ██▓▓
+    ▓▓██     ▒▓██▒░░▒███▓▓▒       │                                                                │  ██▓▓
     ▓▓██     ▓██░▓██▓░███▓▓       │ ────────────────────────────────────────────────────────────── │  ██▓▓
     ▓▓██     ▓██▒████▒███▓▓       │ Computer Programming AAS at SCTCC                              │  ██▓▓
     ▓▓██     ▒██░▒▓▓▒░██▓▓▒       │                                                                │  ██▓▓
